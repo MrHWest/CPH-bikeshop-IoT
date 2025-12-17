@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Profil – CPHBS</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="brand">CPHBS – Copenhagen BikeShop</div>
+    <nav class="nav">
+      <a href="/index.html" class="nav-link">Forside</a>
+      <a href="/about.html" class="nav-link">Om os</a>
+      <a href="/leaderboard.html" class="btn btn-teal">Top 10</a>
+    </nav>
+  </header>
+
+  
+  <main class="section">
+    <div class="about-pane">
+      <h2 id="profileName">Bruger</h2>
+      <p id="profileTitle" style="margin-top:-8px;color:#4b7c78;">Din profil</p>
+
+      <div class="stats" style="margin-top:24px;">
+        <div class="stat"><span>Point:</span> <span id="points">0</span></div>
+        <div class="stat"><span>Badge:</span> <span id="badges">Ingen</span></div>
+        <div class="stat"><span>CO₂ sparet:</span> <span id="co2">0 kg</span></div>
+      </div>
+
+      <div style="margin-top:24px; display:flex; gap:12px; flex-wrap:wrap;">
+        <a href="/leaderboard.html" class="btn btn-teal">Se Top 10</a>
+        <a href="/login.html" class="btn btn-outline">Skift brugernavn</a>
+      </div>
+    </div>
+  </main>
+
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 CPHBS – Copenhagen BikeShop</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

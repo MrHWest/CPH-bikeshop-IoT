@@ -1,0 +1,251 @@
+:root {
+  --teal: #1abc9c;        /* standard teal */
+  --teal-blue: #0d9bbd;   /* mere blå nuance */
+  --teal-dark: #0a7a96;
+  --bg: #eafcfd;          /* lys blålig baggrund */
+  --card: #ffffff;
+  --text: #083d3c;
+  --muted: #4b7c78;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--bg);   /* fast baggrund */
+  color: var(--text);
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background: var(--card);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.brand {
+  font-weight: bold;
+  color: var(--teal-blue);
+}
+.nav {
+  display: flex;
+  gap: 12px;
+}
+.nav-link {
+  text-decoration: none;
+  color: var(--text);
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+.nav-link:hover {
+  background: var(--teal-blue);
+  color: white;
+}
+
+/* Hero section */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 60vh;
+  background: var(--teal-blue);   /* fast blå‑teal */
+  color: white;
+  padding: 40px 20px;
+}
+.hero-content {
+  max-width: 700px;
+}
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 16px;
+}
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 24px;
+}
+
+/* Centered layout for login/profile */
+.centered {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Cards */
+.auth-card, .profile-card {
+  background: var(--card);
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+.auth-card h2, .profile-card h2 {
+  margin-top: 0;
+  color: var(--teal-dark);
+}
+
+/* Inputs */
+label {
+  display: block;
+  margin: 12px 0 6px;
+  text-align: left;
+}
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid var(--teal-blue);
+  margin-bottom: 16px;
+  background: #fff;
+  color: var(--text);
+  caret-color: var(--teal-blue);
+}
+input:focus {
+  outline: none;
+  border-color: var(--teal-dark);
+  box-shadow: 0 0 0 3px rgba(13,155,189,0.2);
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+  text-align: center;
+}
+.btn-teal {
+  background: var(--teal-blue);
+  color: white;
+}
+.btn-teal:hover {
+  background: var(--teal-dark);
+}
+.btn-outline {
+  border: 2px solid var(--teal-blue);
+  color: var(--teal-blue);
+  background: transparent;
+}
+.btn-outline:hover {
+  background: var(--teal-blue);
+  color: white;
+}
+.btn.full {
+  width: 100%;
+}
+
+/* Stats on profile */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+}
+.stat {
+  background: var(--bg);
+  padding: 12px;
+  border-radius: 12px;
+  flex: 1;
+  margin: 0 6px;
+  box-shadow: inset 0 0 4px rgba(0,0,0,0.1);
+}
+.stat span {
+  display: block;
+  font-weight: 600;
+}
+
+/* Center on-page */
+.about-pane {
+  background: var(--card);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  max-width: 800px;
+  margin: 40px auto;             
+  text-align: left;
+}
+
+.about-pane h2 {
+  color: var(--teal-dark);
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.about-pane p {
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+
+/* Leaderboard */
+#leaderboardList div {
+  background: var(--card);
+  margin: 8px 0;
+  padding: 12px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Leaderboard */
+.leaderboard-table {
+  width: 100%;
+  border-collapse: separate;   /* gør det muligt at runde */
+  border-spacing: 0;
+  margin-top: 20px;
+  border: 1px solid #ddd;
+  border-radius: 16px;         /* afrundede hjørner */
+  overflow: hidden;            /* sikrer at hjørnerne vises */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.leaderboard-table th, .leaderboard-table td {
+  padding: 12px;
+  text-align: center;
+}
+
+.leaderboard-table th {
+  background: var(--teal-blue);
+  color: white;
+  font-weight: 600;
+}
+
+.leaderboard-table tr:nth-child(even) td {
+  background: #f9f9f9;
+}
+
+.leaderboard-table tr:hover td {
+  background: rgba(13,155,189,0.08); /* let highlight */
+}
+
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 16px;
+  color: var(--muted);
+  background: var(--card);
+  margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .stats {
+    flex-direction: column;
+  }
+  .stat {
+    margin: 6px 0;
+  }
+}
